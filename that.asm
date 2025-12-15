@@ -1,0 +1,8 @@
+@5
+D=A
+@THAT
+A=D+M
+A=M
+(END)
+@END
+0;JMP

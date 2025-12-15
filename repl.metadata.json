@@ -1,0 +1,49 @@
+{
+    "id": "fd4ba6c3-7068-4639-aa5c-c61581063994",
+    "title": "VM2 Implementation",
+    "isPrivate": false,
+    "slug": "VM2-Implementation",
+    "wasPublished": false,
+    "timeCreated": "2023-11-23T15:26:29.383Z",
+    "timeUpdated": "2023-12-12T02:23:25.176Z",
+    "user": {
+        "id": 19617830,
+        "username": "Hubiejr"
+    },
+    "language": "nix",
+    "config": {
+        "isServer": null,
+        "isExtension": null,
+        "gitRemoteUrl": null,
+        "isVnc": null,
+        "doClone": null
+    },
+    "multiplayers": [
+        {
+            "id": 11595025,
+            "username": "JaredGrubb"
+        },
+        {
+            "id": 7800226,
+            "username": "lonniebowe"
+        }
+    ],
+    "source": {
+        "release": {
+            "id": "db30f333-1acf-40df-86b5-dd750b1d9f28",
+            "description": "Updated nix cache file",
+            "hostedUrl": "https://release-db30f333-1acf-40df-86b5-dd750b1d9f28.id.repl.co",
+            "user": {
+                "id": 13066664,
+                "username": "tobyho"
+            }
+        },
+        "deployment": {
+            "id": 423,
+            "domain": null
+        }
+    },
+    "domains": [],
+    "isAlwaysOn": false,
+    "isBoosted": false
+}

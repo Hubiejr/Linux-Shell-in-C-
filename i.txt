@@ -1,0 +1,2 @@
+call coolBeans 2
+return
